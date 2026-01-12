@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_layout_file>
+	<FileVersion major="1" minor="0" />
+	<ActiveTarget name="Debug" />
+	<File name="algoritmi.h" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="119" topLine="147" />
+		</Cursor>
+		<Folding>
+			<Collapse line="34" />
+			<Collapse line="50" />
+			<Collapse line="69" />
+			<Collapse line="80" />
+			<Collapse line="98" />
+			<Collapse line="129" />
+			<Collapse line="148" />
+			<Collapse line="167" />
+			<Collapse line="176" />
+			<Collapse line="183" />
+			<Collapse line="198" />
+			<Collapse line="257" />
+		</Folding>
+	</File>
+	<File name="fisa_frecvente.h" open="0" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="6205" topLine="177" />
+		</Cursor>
+		<Folding>
+			<Collapse line="39" />
+			<Collapse line="206" />
+			<Collapse line="220" />
+			<Collapse line="231" />
+			<Collapse line="246" />
+		</Folding>
+	</File>
+	<File name="probleme_frecventa.h" open="0" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="8009" topLine="330" />
+		</Cursor>
+		<Folding>
+			<Collapse line="5" />
+			<Collapse line="12" />
+		</Folding>
+	</File>
+	<File name="main.cpp" open="1" top="0" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="315" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="corectareaTemei.h" open="0" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="213" topLine="18" />
+		</Cursor>
+	</File>
+	<File name="exIns_Ster.h" open="0" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4467" topLine="135" />
+		</Cursor>
+		<Folding>
+			<Collapse line="8" />
+			<Collapse line="18" />
+			<Collapse line="41" />
+			<Collapse line="49" />
+			<Collapse line="81" />
+		</Folding>
+	</File>
+	<File name="exerciti_fisa.h" open="0" top="0" tabpos="6" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="6549" topLine="318" />
+		</Cursor>
+		<Folding>
+			<Collapse line="19" />
+			<Collapse line="28" />
+			<Collapse line="124" />
+			<Collapse line="134" />
+			<Collapse line="214" />
+			<Collapse line="224" />
+		</Folding>
+	</File>
+	<File name="Tema_secvente.h" open="0" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="8182" topLine="320" />
+		</Cursor>
+	</File>
+	<File name="problemeSortare.h" open="0" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="52" topLine="15" />
+		</Cursor>
+		<Folding>
+			<Collapse line="10" />
+			<Collapse line="19" />
+		</Folding>
+	</File>
+	<File name="tema.h" open="0" top="0" tabpos="6" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="10035" topLine="322" />
+		</Cursor>
+		<Folding>
+			<Collapse line="9" />
+		</Folding>
+	</File>
+	<File name="probleme_secvente.h" open="0" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="10851" topLine="375" />
+		</Cursor>
+		<Folding>
+			<Collapse line="5" />
+			<Collapse line="12" />
+		</Folding>
+	</File>
+	<File name="problemeInserare_stergere.h" open="0" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="14067" topLine="495" />
+		</Cursor>
+		<Folding>
+			<Collapse line="6" />
+			<Collapse line="13" />
+			<Collapse line="34" />
+			<Collapse line="117" />
+			<Collapse line="127" />
+			<Collapse line="139" />
+			<Collapse line="146" />
+			<Collapse line="155" />
+			<Collapse line="193" />
+			<Collapse line="204" />
+			<Collapse line="217" />
+			<Collapse line="228" />
+		</Folding>
+	</File>
+	<File name="data.txt" open="0" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="20" topLine="0" />
+		</Cursor>
+	</File>
+</CodeBlocks_layout_file>

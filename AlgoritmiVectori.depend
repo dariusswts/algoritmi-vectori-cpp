@@ -1,0 +1,49 @@
+# depslib dependency file v1.0
+1765205105 source:c:\mycode\algoritmivectori\algoritmivectori\main.cpp
+	<iostream>
+	<fstream>
+	"probleme_secvente.h"
+
+1764606608 c:\mycode\algoritmivectori\algoritmivectori\algoritmi.h
+	<iostream>
+	<fstream>
+
+1760682472 c:\mycode\algoritmivectori\algoritmivectori\problemesortare.h
+	<fstream>
+	<iostream>
+
+1761148265 c:\mycode\algoritmivectori\algoritmivectori\exerciti_fisa.h
+	<iostream>
+	<fstream>
+	<cmath>
+
+1762605689 c:\mycode\algoritmivectori\algoritmivectori\tema.h
+	<iostream>
+	<fstream>
+	<cmath>
+
+1763567786 c:\mycode\algoritmivectori\algoritmivectori\problemeinserare_stergere.h
+	<iostream>
+	<fstream>
+	<cmath>
+
+1762361617 c:\mycode\algoritmivectori\algoritmivectori\exins_ster.h
+	<iostream>
+	<fstream>
+
+1763055111 c:\mycode\algoritmivectori\algoritmivectori\corectareatemei.h
+	<fstream>
+	<iostream>
+
+1764605114 c:\mycode\algoritmivectori\algoritmivectori\probleme_frecventa.h
+	<iostream>
+	<fstream>
+
+1764177414 c:\mycode\algoritmivectori\algoritmivectori\fisa_frecvente.h
+	<iostream>
+	<fstream>
+
+1765376671 c:\mycode\algoritmivectori\algoritmivectori\probleme_secvente.h
+	<iostream>
+	<fstream>
+
